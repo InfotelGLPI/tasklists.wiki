@@ -1,6 +1,6 @@
 Welcome to the tasklists wiki! How to use it ?
 
-# Define contexts : 
+# Define contexts
 Setup > Dropdowns > Tasklists > Contexts
 
 These are the different contexts that can be used to manage tasks
@@ -8,10 +8,34 @@ These are the different contexts that can be used to manage tasks
 * With statutes tab : Sort the linked statuses
 * With visibility tab : Define groups allowed to use context
 
-# Define statuses : 
+# Define statuses
 Setup > Dropdowns > Tasklists > Statuses
 
 These are the different statuses that can be used with contexts : 
 * Add a color for status
 * Define as finished state (for kanban view : "Archive all tasks of this state" link)
 * Link it with a context
+
+# (Option) Setup notifications
+Define how receive task creation / modification / deletion of tasks
+
+# Create tasks
+Enjoy ! You can now create tasks from Kanban view.
+
+Now you can : 
+
+- [X] Create & define actors of tasks
+- [X] Use richtext on tasks
+- [X] Add comments to tasks
+- [X] Use tasks templates by context
+- [X] Link tasks to tickets
+- [X] Clone task
+- [X] Preference : Define your context by default
+- [X] See percentage of completion from tasks
+
+And use filters : 
+
+- [X] See authors tasks
+- [X] See archived tasks
+- [X] See in progress tasks
+
