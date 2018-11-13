@@ -1,6 +1,8 @@
-Welcome to the tasklists wiki! How to use it ?
+Welcome to the tasklists wiki ! 
 
-# Define contexts
+# How to use it ?
+
+## Define contexts
 Setup > Dropdowns > Tasklists > Contexts
 
 These are the different contexts that can be used to manage tasks
@@ -8,7 +10,7 @@ These are the different contexts that can be used to manage tasks
 * With statutes tab : Sort the linked statuses
 * With visibility tab : Define groups allowed to use context
 
-# Define statuses
+## Define statuses
 Setup > Dropdowns > Tasklists > Statuses
 
 These are the different statuses that can be used with contexts : 
@@ -16,10 +18,10 @@ These are the different statuses that can be used with contexts :
 * Define as finished state (for kanban view : "Archive all tasks of this state" link)
 * Link it with a context
 
-# (Option) Setup notifications
+## (Option) Setup notifications
 Define how receive task creation / modification / deletion of tasks
 
-# Create tasks
+## Create tasks
 Enjoy ! You can now create tasks from Kanban view.
 
 Now you can : 
