@@ -8,13 +8,13 @@ Welcome to the tasklists wiki !
 ## Define contexts
 Setup > Dropdowns > Tasklists > Contexts
 
-These are the different contexts that can be used to manage tasks
 On screenshot, we created 4 contexts : 
 - GLPI
 - GLPI > Project 1
 - GLPI > Project 2
 - GLPI > Project 3
 
+These are the different contexts that can be used to manage tasks : 
 * With statutes tab : Sort the linked statuses
 * With visibility tab : Define groups allowed to use context
 
