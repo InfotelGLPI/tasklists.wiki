@@ -37,7 +37,7 @@ These are the different statuses that can be used with contexts :
 Define how receive task creation / modification / deletion of tasks
 
 ## Create tasks
-Enjoy ! You can now create tasks from Kanban view.
+Enjoy ! You can now create tasks from Kanban view & move them into each statuses.
 
 Now you can : 
 
@@ -46,7 +46,8 @@ Now you can :
 - [X] Add comments to tasks
 - [X] Use tasks templates by context
 - [X] Link tasks to tickets
-- [X] Clone task
+- [X] Clone tasks
+- [X] Archive tasks
 - [X] Preference : Define your context by default
 - [X] See percentage of completion from tasks
 
