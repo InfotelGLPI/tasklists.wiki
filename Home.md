@@ -31,7 +31,7 @@ On screenshot, we created 5 statuses :
 These are the different statuses that can be used with contexts : 
 * Add a color for status
 * Define as finished state (for kanban view : "Archive all tasks of this state" link)
-* Link it with a context
+* Link them with contexts
 
 ## (Option) Setup notifications
 Define how receive task creation / modification / deletion of tasks
