@@ -2,16 +2,31 @@ Welcome to the tasklists wiki !
 
 # How to use it ?
 
+
+![Plugin tasklists](https://raw.githubusercontent.com/InfotelGLPI/tasklists/master/screenshots/kanban.png "Plugin tasklists")
+
 ## Define contexts
 Setup > Dropdowns > Tasklists > Contexts
 
 These are the different contexts that can be used to manage tasks
+On screenshot, we created 4 contexts : 
+- GLPI
+- GLPI > Project 1
+- GLPI > Project 2
+- GLPI > Project 3
 
 * With statutes tab : Sort the linked statuses
 * With visibility tab : Define groups allowed to use context
 
 ## Define statuses
 Setup > Dropdowns > Tasklists > Statuses
+
+On screenshot, we created 5 statuses :
+- To plan
+- Planned
+- In progress
+- Resolved
+- Closed
 
 These are the different statuses that can be used with contexts : 
 * Add a color for status
