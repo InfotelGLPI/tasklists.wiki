@@ -18,8 +18,10 @@ These are the different contexts that can be used to manage tasks :
 * With statutes tab : Sort the linked statuses
 * With visibility tab : Define groups allowed to use context
 
-## Define statuses
-Setup > Dropdowns > Tasklists > Statuses
+## Define rights to profiles which use the plugin
+Administration > Profiles
+
+## Define statuses from Kanban
 
 On screenshot, we created 5 statuses :
 - To plan
